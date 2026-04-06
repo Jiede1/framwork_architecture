@@ -1,0 +1,9 @@
+[submodule "spring-ioc-conditional"]
+	path = spring-ioc-conditional
+	url = ./spring-ioc-conditional
+[submodule "web-servlet-deploy"]
+	path = web-servlet-deploy
+	url = ./web-servlet-deploy
+[submodule "web-mvc"]
+	path = web-mvc
+	url = ./web-mvc
