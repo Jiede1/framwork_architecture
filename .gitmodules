@@ -1,9 +1,9 @@
 [submodule "spring-ioc-conditional"]
 	path = spring-ioc-conditional
-	url = ./spring-ioc-conditional
+	url = https://github.com/Jiede1/framwork-architecture-spring-ioc-conditional.git
 [submodule "web-servlet-deploy"]
 	path = web-servlet-deploy
-	url = ./web-servlet-deploy
+	url = https://github.com/Jiede1/framwork-architecture-web-servlet-deploy.git
 [submodule "web-mvc"]
 	path = web-mvc
-	url = ./web-mvc
+	url = https://github.com/Jiede1/framwork-architecture-web-mvc.git
